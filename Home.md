@@ -7,6 +7,6 @@
 
 # Enlaces
 
-1. [Entregable]()
-2. [Guía de estilo de programación](https://github.com/sanhidalgoo/heap-group/wiki/Reglas-de-Programaci%C3%B3n)
-3. Reglas de programación
+1. [Entregable](https://github.com/sanhidalgoo/heap-group/wiki/Entregable)
+2. [Guía de estilo de programación](https://github.com/sanhidalgoo/heap-group/wiki/Guia-de-Estilo-de-Programaci%C3%B3n)
+3. [Reglas de programación](https://github.com/sanhidalgoo/heap-group/wiki/Reglas-de-Programaci%C3%B3n)
