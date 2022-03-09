@@ -6,3 +6,7 @@
 * Santiago Hidalgo Ocampo - <shidalgoo1@eafit.edu.co>
 
 # Enlaces
+
+1. [Entregable]()
+2. [Guía de estilo de programación](https://github.com/sanhidalgoo/heap-group/wiki/Reglas-de-Programaci%C3%B3n)
+3. Reglas de programación
