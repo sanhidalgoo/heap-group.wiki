@@ -4,7 +4,7 @@
 
 # Diagrama de clases
 
-[Link Diagrama,](https://miro.com/app/board/uXjVOPdloS0=/)
+[Link Diagrama.](https://miro.com/app/board/uXjVOPdloS0=/)
 
 # Diagrama de arquitectura
 
