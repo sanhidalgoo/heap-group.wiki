@@ -1,4 +1,5 @@
 # Logo del equipo
+![image](https://user-images.githubusercontent.com/53051441/159184148-1de42729-5aa9-417e-91aa-01ad37741858.png)
 
 # Modelo verbal definitivo
 
