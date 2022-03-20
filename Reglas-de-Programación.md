@@ -4,6 +4,7 @@
   - Se permite añadir comportamiento.
   - Así solo existe un único punto de acceso.
   - Atributos siempre _privados_.
+- Coloque la información del autor del código de cada archivo en la parte de arriba de cada archivo (como un comentario).
 
 # Reglas para modelos
 - Siempre se debe definir setters y getters.
