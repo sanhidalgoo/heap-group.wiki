@@ -1,7 +1,7 @@
 # Logo del equipo
 ![image](https://user-images.githubusercontent.com/53051441/159184148-1de42729-5aa9-417e-91aa-01ad37741858.png)
 
-# Modelo verbal definitive
+# Modelo verbal definitivo
 
 Heap group es un proyecto que consiste esencialmente en vender cervezas a través de una plataforma web. El objetivo es centralizar la venta de diversas cervezas de distintos proveedores y ofrecerlo de manera amigable a potenciales clientes. A través de este sistema, los usuarios podrán además hacer reviews de las cervezas para que así, con base a esto, la comunidad pueda contar con comentarios de los mismos consumidores..
 
