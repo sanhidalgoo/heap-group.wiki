@@ -62,7 +62,20 @@ Su vista asociada es `resources/views/userspace/beers/index.blade.php`. Una imá
 
 A través de una sección de ranking, se permite ver el top 10 de cervezas con mejores promedios de calificaciones. el controlador asociado es `User/BeerController` y su método inicia en la linea 39. el siguiente texto resaltado es un [link al código del controlador](https://github.com/sanhidalgoo/heap-group/blob/main/app/Http/Controllers/User/BeerController.php):
 
-<img width="430" alt="image" src="https://user-images.githubusercontent.com/52968645/160849184-ce58d028-91f8-4134-bdcd-0ab22ca6548e.png">
+```php
+public function ranking()
+    {
+        $beers = Beer::all();
+        $beers = $beers->sortBy(function ($beer) {
+            return $beer->getRating();
+        }, 0, true);
+
+        $viewData = [];
+        $viewData["beers"] = $beers;
+        $viewData["beersInCart"] = session()->get("beers") ?? [];
+        return view('userspace.beers.ranking')->with("viewData", $viewData);
+    }
+```
 
 
 Su vista asociada es `resources/views/userspace/beers/ranking.blade.php`. Una imágen del ranking mostrando las primeras posiciones:
