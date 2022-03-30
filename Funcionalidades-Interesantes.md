@@ -6,4 +6,4 @@
 
 ## Ranking por rating de cervezas
 
-## 
+## Página personalizada de error 404
