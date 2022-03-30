@@ -10,7 +10,9 @@ El proyecto en su primer producto mínimo viable no busca procesar pagos, sin em
 
 # Diagrama de clases
 
-[Link Diagrama.](https://miro.com/app/board/uXjVOPdloS0=/)
+[Link Diagrama Google Drive](https://drive.google.com/file/d/1-UbcbiZxgFmAvDGh45gYRSB8OPY8C5OF/view?usp=sharing)
+
+<p align="center"><img src="https://drive.google.com/file/d/1-UbcbiZxgFmAvDGh45gYRSB8OPY8C5OF/view?usp=sharing" ></p>
 
 # Diagrama de arquitectura
 
