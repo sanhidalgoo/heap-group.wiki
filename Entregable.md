@@ -15,4 +15,5 @@ El proyecto en su primer producto mínimo viable no busca procesar pagos, sin em
 # Diagrama de arquitectura
 
 [Link Google Drive.](https://drive.google.com/file/d/1qOgfNYyD3g05wD2j4An95wlYFrlwaAFR/view?usp=sharing)
+
 <p align="center"><img src="https://drive.google.com/file/d/1qOgfNYyD3g05wD2j4An95wlYFrlwaAFR/view?usp=sharing" ></p>
