@@ -22,7 +22,7 @@ El proyecto en su primer producto mínimo viable no busca procesar pagos, sin em
 
 # Despliegue automático
 
-![image](https://user-images.githubusercontent.com/53051441/169699084-4cc5f8a3-0c7c-42f4-b214-e735421e9d4e.png)
+![image](https://user-images.githubusercontent.com/53051441/169699130-74dfa883-11b2-432a-acbb-9d1f258b933a.png)
 
 
 
