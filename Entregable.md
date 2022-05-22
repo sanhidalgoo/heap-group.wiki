@@ -22,7 +22,7 @@ El proyecto en su primer producto mínimo viable no busca procesar pagos, sin em
 
 # Despliegue automático
 
-![DiagramaArquitectura-CI_CD drawio](https://user-images.githubusercontent.com/53051441/169698984-981e389f-cdc6-46ed-9050-8ec75ddff09c.png)
+![image](https://user-images.githubusercontent.com/53051441/169699084-4cc5f8a3-0c7c-42f4-b214-e735421e9d4e.png)
 
 
 
