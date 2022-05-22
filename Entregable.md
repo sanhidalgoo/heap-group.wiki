@@ -19,3 +19,10 @@ El proyecto en su primer producto mínimo viable no busca procesar pagos, sin em
 [Link Google Drive.](https://drive.google.com/file/d/1qOgfNYyD3g05wD2j4An95wlYFrlwaAFR/view?usp=sharing)
 
 <p align="center"><img src="https://drive.google.com/file/d/1qOgfNYyD3g05wD2j4An95wlYFrlwaAFR/view?usp=sharing" ></p>
+
+# Despliegue automático
+
+![DiagramaArquitectura-CI_CD drawio](https://user-images.githubusercontent.com/53051441/169698984-981e389f-cdc6-46ed-9050-8ec75ddff09c.png)
+
+
+
