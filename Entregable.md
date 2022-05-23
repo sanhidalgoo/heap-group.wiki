@@ -12,13 +12,13 @@ El proyecto en su primer producto mínimo viable no busca procesar pagos, sin em
 
 [Link Diagrama Google Drive](https://drive.google.com/file/d/1-UbcbiZxgFmAvDGh45gYRSB8OPY8C5OF/view?usp=sharing)
 
-<p align="center"><img src="https://drive.google.com/file/d/1-UbcbiZxgFmAvDGh45gYRSB8OPY8C5OF/view?usp=sharing" ></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/52968530/169726583-a48df8a4-d359-4e5b-9730-0d50169da906.jpg" ></p>
 
 # Diagrama de arquitectura
 
 [Link Google Drive.](https://drive.google.com/file/d/1qOgfNYyD3g05wD2j4An95wlYFrlwaAFR/view?usp=sharing)
 
-<p align="center"><img src="https://drive.google.com/file/d/1qOgfNYyD3g05wD2j4An95wlYFrlwaAFR/view?usp=sharing" ></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/52968530/169726256-de576b7c-f175-47f5-95de-1e3fdd36ada8.png" ></p>
 
 # Despliegue automático
 
