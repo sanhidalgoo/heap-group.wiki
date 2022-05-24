@@ -18,7 +18,7 @@ El proyecto en su primer producto mínimo viable no busca procesar pagos, sin em
 
 [Link Google Drive.](https://drive.google.com/file/d/1qOgfNYyD3g05wD2j4An95wlYFrlwaAFR/view?usp=sharing)
 
-<p align="center"><img src="https://user-images.githubusercontent.com/52968530/169726256-de576b7c-f175-47f5-95de-1e3fdd36ada8.png" ></p>
+![image](https://user-images.githubusercontent.com/53051441/169941094-94ef4075-1cd1-404c-bc4f-dab924fe8622.png)
 
 # Despliegue automático
 
