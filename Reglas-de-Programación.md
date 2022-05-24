@@ -7,7 +7,7 @@
 - Coloque la información del autor del código de cada archivo en la parte de arriba de cada archivo (como un comentario).
 
 # Reglas para modelos
-- Siempre se debe definir setters y getters.
+- Siempre se debe definir setters y getters para atributos de clase.
 - Se debe poner siempre un comentario que indique los atributos de la clase con su tipo de dato y una breve descripción.
 - Siempre heredar de la clase `Model`.
 - El nombre del modelo siempre en singular.
@@ -17,9 +17,7 @@
 
 - Nunca hacer `echo` desde los controladores.
 - Siempre heredar de `Controller`.
-- No realizar validaciones en el controlador. Se deben realizar las validaciones en el modelo.
-  - Así siempre la validación se hace desde un mismo lugar.
-  - Cuando se tienen distintos controladores que necesitan validar una misma clase, es mejor que las validaciones estén solo en el modelo ya que se evita código replicado.
+- No realizar validaciones de request en el controlador (validaciones tipo request). Se deben realizar las validaciones a través de FormRequests.
 
 # Reglas para vistas
 
